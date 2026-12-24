@@ -3,3 +3,17 @@ dist/
 .env
 .DS_Store
 *.log
+
+# 整理時加入
+刪除區/
+*_不上傳/
+local_config.py
+secrets.h
+.env
+.env.*
+__pycache__/
+venv/
+.venv/
+node_modules/
+~$*
+desktop.ini
