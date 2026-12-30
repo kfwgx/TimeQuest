@@ -2,7 +2,7 @@
 
 把一天的行程、待辦事項和習慣放在同一個手機畫面裡。打開網頁就能用，也能加到手機主畫面，不需要註冊帳號。
 
-**[開啟 TimeQuest](https://raspberrypirogrt.github.io/TimeQuest/)**（建議用手機開啟）
+**[開啟 TimeQuest](https://kfwgx.github.io/TimeQuest/)**（建議用手機開啟）
 
 ![TimeQuest 的首頁時間軸、每週排程與習慣統計畫面](docs/images/hero.png)
 
@@ -76,7 +76,7 @@ flowchart LR
 
 ## 快速開始
 
-1. 用手機瀏覽器打開 <https://raspberrypirogrt.github.io/TimeQuest/>。
+1. 用手機瀏覽器打開 <https://kfwgx.github.io/TimeQuest/>。
 2. 從瀏覽器選單選「加入主畫面」，之後就能像一般 App 一樣開啟。
 3. 按右下角的 + 新增第一筆行程，左右滑動切換時間軸和待辦。
 
